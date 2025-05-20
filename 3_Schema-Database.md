@@ -12,9 +12,11 @@ On the first Initialisation the Database is created.<br>
 
 
 # Schema
-The Schema has following Structure.<br>
+The schema has following Structure.<br>
 You define all Tables in this JSON.<br>
 On the first Initialisation the Schema is created.<br>
+
+The schema can be modified after creation. New columns or primary Keys are automatically added to existing tables without manual intervention. Before making any changes, it's recommended to back up the SQLite database by copying it manually. This ensures that you have a backup in case anything goes wrong during the migration.
 
 ```json
 {

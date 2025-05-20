@@ -1,3 +1,6 @@
+At the Moment you only need these Dependencys!
+In the Future you may have to Install the Plugin to use all Features.
+
 # Dependencys
 ## Gradle
 

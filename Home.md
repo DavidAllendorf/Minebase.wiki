@@ -1,5 +1,0 @@
-### Introduction
-
-### Initialisation
-
-### Functions & Examples

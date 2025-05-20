@@ -1,5 +1,10 @@
 # Initialisation
-Initialisation in a Minecraft Plugin
+Standalone Initialisation:
+```java
+   new MineDb(new Logger, new File("SOME_PATH"));
+```
+
+Initialisation in a Minecraft Plugin Example:
 ```java
     private final MineDb api;
 
@@ -8,6 +13,7 @@ Initialisation in a Minecraft Plugin
         this.getServer().getPluginManager().registerEvents(this, this);
         try {
             this.api = new MineDb(getLogger(), getDataFolder());
+            this.api.loadSchema();
             doSomething(this.api); //Example
         } catch (Exception e) {
             log.severe("Database couldn't be initialized");
@@ -20,7 +26,21 @@ Initialisation in a Minecraft Plugin
     }
 
 ```
-# Special Initialisation
+Initialisation with Name:
+```java
+   new MineDb(new Logger, new File("SOME_PATH"), "custom.db");
+```
+
+# loadSchema
+Standard Schema:
+```java
+   MineDb.loadSchema(); //initialized MineDb!
+```
+
+Custom Schema:
+```java
+   MineDb.loadSchema("custom.json"); //initialized MineDb!
+```
 
 # Insert
 ```java
@@ -74,5 +94,24 @@ Initialisation in a Minecraft Plugin
    //rs.getColumn(1,"name")
 ```
 
-# More to Come....
+# createTable
+
+"Expert" Function. You shouldn use this normally:
+```java
+   TableConfig conf = new TableConfig("tableName");
+   conf.addColumn("uuid", TableConfig.ColTypes.INTEGER);
+   conf.addColumn("name", TableConfig.ColTypes.TEXT);
+   conf.addColumn("progress", TableConfig.ColTypes.REAL);
+   conf.setPrimary("uuid");
+   api.createTable(conf);
+```
+
+# deleteTable
+
+"Expert" Function. You shouldn use this normally:
+```java
+   api.deleteTable("tableName");
+```
+
+
 

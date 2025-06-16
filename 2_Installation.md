@@ -1,5 +1,5 @@
-At the Moment you only need these Dependencys!
-In the Future you may have to Install the Plugin to use all Features.
+Download and move the Plugin to your Server-Plugin-Folder.
+Download [here](https://github.com/DavidAllendorf/Minebase/releases)
 
 # Dependencys
 ## Gradle

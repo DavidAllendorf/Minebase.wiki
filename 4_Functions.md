@@ -94,9 +94,16 @@ Custom Schema:
    //rs.getColumn(1,"name")
 ```
 
+### Select-Aggregate-Function
+> When using aggregate Functions(_AVG, COUNT, MAX, MIN, SUM_) you have to create **Aliases** ("column" as "alias") to use them later
+```java
+   ReturnSet rs =  api.select(TEST_TABLE, col("sum(progress) as sum_progress"));
+   return rs.getColumn(0, "sum_progress").equalsIgnoreCase("100.3");
+```
+
 # createTable
 
-"Expert" Function. You shouldn use this normally:
+> "Expert" Function. You shouldn use this normally:
 ```java
    TableConfig conf = new TableConfig("tableName");
    conf.addColumn("uuid", TableConfig.ColTypes.INTEGER);
@@ -108,7 +115,7 @@ Custom Schema:
 
 # deleteTable
 
-"Expert" Function. You shouldn use this normally:
+> "Expert" Function. You shouldn use this normally:
 ```java
    api.deleteTable("tableName");
 ```

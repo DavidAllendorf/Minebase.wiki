@@ -18,7 +18,7 @@ dependencyResolutionManagement {
 Add the dependency:  
 ```gradle	
 dependencies {
-        implementation 'com.github.DavidAllendorf:Minebase:1.2.0'
+        implementation 'com.github.DavidAllendorf:Minebase:1.2.1'
 }
 ```
 ## Maven

@@ -18,7 +18,7 @@ dependencyResolutionManagement {
 Add the dependency:  
 ```gradle	
 dependencies {
-        implementation 'com.github.DavidAllendorf:Minebase:1.21.11_1.2.3'
+        implementation 'com.github.DavidAllendorf:Minebase:MC1.21.11_V1.2.4'
 }
 ```
 ## Maven
@@ -37,6 +37,6 @@ Add the dependency:
 <dependency>
     <groupId>com.github.DavidAllendorf</groupId>
     <artifactId>Minebase</artifactId>
-    <version>1.21.11_1.2.3</version>
+    <version>MC1.21.11_V1.2.4</version>
 </dependency>
 ```
